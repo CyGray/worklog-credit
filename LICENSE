@@ -1,0 +1,62 @@
+Worklog Credit Noncommercial Use License 1.0
+
+Copyright (c) 2026 Worklog Credit contributors. All rights reserved.
+
+1. Licensed work
+
+This license applies to the original source code, documentation, and original
+assets in this repository that the relevant copyright holders have authority
+to license (the Software). Third-party works and dependencies remain governed
+by their respective licenses.
+
+2. Limited permission
+
+Subject to the conditions below, permission is granted, without charge, to
+inspect, download, compile, install, run, and modify the Software solely for
+private personal, educational, noncommercial research, or private noncommercial
+group use. Copies and modifications necessary for those purposes are allowed.
+You must retain this license and applicable copyright and attribution notices.
+
+3. Restrictions
+
+Except as expressly permitted by this license, separate written permission
+from the applicable rights holders is required to reproduce, redistribute,
+republish, sublicense, or otherwise provide copies of the Software or its
+derivatives to others. You may not sell, rent, license for a fee, monetize,
+offer as a commercial service, incorporate into a commercial product, or
+otherwise use the Software or its derivatives for commercial purposes.
+
+Operating a private instance for an invited noncommercial group is permitted.
+This does not authorize distribution of its source or binaries, public hosting
+as a service for third parties, or commercial operation.
+
+4. Patents and other rights
+
+No patent license, trademark license, or right to represent affiliation with
+the copyright holders is granted. As a condition of the permissions in this
+license, you must not seek, obtain, or assert patent claims based on the
+Software or modifications derived from material obtained under this license,
+to the extent permitted by applicable law. This condition does not restrict
+independent inventions that are not derived from the Software.
+
+5. Platform and statutory rights
+
+This license does not restrict viewing, forking, or other limited rights
+granted under the applicable terms of the hosting platform for publicly
+available repositories. Nor does it limit rights that cannot lawfully be
+restricted. Those limited rights do not constitute additional permission for
+commercial use or independent redistribution of the Software.
+
+6. Termination
+
+The permissions under this license terminate automatically if you breach its
+conditions. All rights not expressly granted are reserved.
+
+7. Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED
+BY APPLICABLE LAW, THE COPYRIGHT HOLDERS AND CONTRIBUTORS SHALL NOT BE LIABLE
+FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN
+CONNECTION WITH THE SOFTWARE OR ITS USE.
